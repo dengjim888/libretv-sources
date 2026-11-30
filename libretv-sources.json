@@ -243,7 +243,7 @@
   "liveSources": [
     {
       "name": "聚合直播（每日自动更新）",
-      "url": "https://raw.githubusercontent.com/erxuw196/libretv-sources/main/live/merged.m3u",
+      "url": "https://raw.githubusercontent.com/dengjim888/libretv-sources/main/live/merged.m3u",
       "epg": "http://epg.51zmt.top:8000/e.xml.gz"
     },
     {
